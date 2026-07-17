@@ -1,0 +1,106 @@
+======================================================================
+FINANCIAL LITERACY CHATBOT KNOWLEDGE BASE (knowledge.txt)
+======================================================================
+
+[TOPIC: SAVINGS & BUDGETING]
+
+TERM: Budget
+SIMPLE DEFINITION: A game plan for your money. It tracks how much money you have coming in (income) versus how much is going out (expenses) so you don't run out before the month ends.
+ANALOGY: Think of a budget like a GPS for a road trip. It tells you exactly where your money is going, rather than letting you wonder where it all went.
+Resources: A great starting point is the 50/30/20 rule, which helps you divide your income between needs, wants, and savings. For a highly-rated, beginner-friendly 11-minute video guide, watch: [Everything You Need to Know About Budgeting](https://www.youtube.com/watch?v=Lgi0hi88-4Q).
+
+TERM: Emergency Fund
+SIMPLE DEFINITION: A safety net of cash set aside strictly for unexpected life events, like car breakdowns, medical bills, or sudden job loss.
+RULE OF THUMB: Try to save 3 to 6 months' worth of living expenses. Keep this money in a separate, easy-to-reach account, not in your daily spending cash.
+Resources: Read this complete guide and try the practice exercises on: [Khan Academy's Emergency Fund Course](https://www.khanacademy.org/college-careers-more/financial-literacy/xa6995ea67a8e9fdd:budgeting-and-saving/xa6995ea67a8e9fdd:saving-money/a/how-do-i-save-wisely).
+
+TERM: High-Yield Savings Account (HYSA)
+SIMPLE DEFINITION: A regular savings account, but on steroids. It pays you a much higher interest rate just for keeping your money there compared to a traditional bank account.
+WHY IT MATTERS: Traditional banks might pay you pennies a year. An HYSA helps your money grow faster just by sitting safely in the bank.
+
+TERM: Net Worth
+SIMPLE DEFINITION: A snapshot of your overall financial health. It is the total value of everything you own (assets) minus everything you owe (debts).
+ANALOGY: If you sold absolutely everything you owned today and paid off all your loans, your net worth is the amount of cash you’d have left over in your pocket.
+
+----------------------------------------------------------------------
+
+[TOPIC: INVESTING & WEALTH BUILDING]
+
+TERM: Investing
+SIMPLE DEFINITION: Putting your money to work in things like stocks, bonds, or real estate with the goal of making it grow over time. 
+RISK WARNING: Unlike savings accounts, investing comes with risk. You can make money, but you can also lose it.
+Resources: To learn the basics, watch this beginner's video: [Investing 101: A Beginner's Guide to Building Wealth](https://www.youtube.com/watch?v=54CJDRIEZ3s).
+
+TERM: Stock / Equity
+SIMPLE DEFINITION: A tiny slice of ownership in a company. If you buy one stock of Apple, you own a miniature piece of Apple.
+HOW IT WORKS: If the company does well, your stock becomes more valuable. If the company struggles, the value goes down.
+Resources: For a simple breakdown of how the stock market works, watch: [Stock Market Basics Explained: Understanding Stocks](https://www.youtube.com/watch?v=aUxzdQ1w4VA).
+
+TERM: Bond
+SIMPLE DEFINITION: An I.O.U. you give to a government or a corporation. You lend them your money for a set period, and they promise to pay it back with a little extra cash (interest).
+ANALOGY: You act like the bank, lending your money to a big institution that promises to pay you back.
+
+TERM: Mutual Fund / ETF (Exchange-Traded Fund)
+SIMPLE DEFINITION: A big basket of different stocks and bonds bundled together. Instead of buying individual stocks, you buy a tiny piece of the whole basket.
+ANALOGY: Buying one stock is like buying one taco. Buying an ETF is like buying the sampler platter—it gives you a little bit of everything so you don't rely on just one flavor.
+
+TERM: Compound Interest
+SIMPLE DEFINITION: Earning interest on top of the interest you've already earned. It creates a snowball effect that grows your money faster and faster over time.
+ANALOGY: Imagine planting a tree. That tree drops seeds, which grow into new trees, which drop more seeds. Eventually, you have a whole forest from just one original seed.
+
+TERM: Diversification
+SIMPLE DEFINITION: Spreading your money across many different investments to lower your risk, rather than putting all your cash into one place.
+GOLDEN RULE: Don't put all your eggs in one basket. If that basket drops, you lose everything. If you spread them across five baskets, you're much safer.
+
+TERM: Capital Gains
+SIMPLE DEFINITION: The profit you make when you sell an asset (like a stock or property) for more money than you originally paid for it.
+EXAMPLE: If you buy a stock for $50 and sell it later for $150, your capital gain is the $100 profit you made.
+----------------------------------------------------------------------
+
+[TOPIC: DEBT & CREDIT]
+
+TERM: Credit Score
+SIMPLE DEFINITION: A three-digit number (usually between 300 and 850) that grades how good you are at paying back borrowed money. 
+WHY IT MATTERS: A high score means banks trust you, making it easier to get loans for cars or houses at lower interest rates. A low score makes borrowing expensive or impossible.
+
+TERM: Interest Rate
+SIMPLE DEFINITION: The cost of borrowing money. If you take out a loan, it's the extra fee you pay the bank for letting you use their cash. If you save money, it's the reward the bank pays you.
+TIP: When borrowing, you want the lowest interest rate possible. When saving/investing, you want the highest.
+
+TERM: Credit Card Balance
+SIMPLE DEFINITION: The total amount of money you owe the credit card company for things you bought using their card.
+GOLDEN RULE: Always pay off your full balance every single month. If you don't, the company charges you massive interest fees on the leftover amount.
+
+TERM: Principal
+SIMPLE DEFINITION: The original amount of money you borrowed in a loan, or the original amount you put into an investment, before any interest gets added.
+EXAMPLE: If you borrow $10,000 to buy a car, your principal is $10,000. 
+
+TERM: APR (Annual Percentage Rate)
+SIMPLE DEFINITION: The total yearly cost of borrowing money, including the interest rate plus any extra fees the bank charges you.
+WHY IT MATTERS: When comparing loans or credit cards, always look at the APR instead of just the interest rate. The APR shows you the true, full price of the loan.
+
+----------------------------------------------------------------------
+
+[TOPIC: RETIREMENT & TAXES]
+
+TERM: 401(k)
+SIMPLE DEFINITION: A special retirement savings plan offered by employers. The money is taken directly out of your paycheck before taxes, making it easier to save for old age.
+PRO TIP: Many companies offer a "match" (e.g., if you put in 3%, they give you an extra 3% for free). Always take the match—it's free money!
+
+TERM: IRA (Individual Retirement Account)
+SIMPLE DEFINITION: A retirement account you open on your own, separate from your job. 
+THE TWO TYPES: 
+1. Traditional IRA: You save money before taxes now, but pay taxes when you withdraw it in retirement.
+2. Roth IRA: You pay taxes on the money now, but when you take it out at retirement, it is 100% tax-free.
+
+TERM: Inflation
+SIMPLE DEFINITION: The gradual increase in prices over time, which means your money buys less than it used to.
+EXAMPLE: If a movie ticket cost $5 twenty years ago and costs $15 today, that is inflation at work. Your cash loses purchasing power if it just sits under a mattress.
+
+TERM: Liquidity
+SIMPLE DEFINITION: How quickly and easily you can turn an asset into cash without losing its value.
+EXAMPLE: Cash in your pocket or a checking account is perfectly liquid. A house is illiquid, because it takes months of paperwork and effort to turn it back into cash.
+
+[RESOURCES]: FINANCIAL LITERACY TERMS 
+If you are new to personal finance, it is helpful to learn the language of money. For a super clear explanation of the most common confusing financial questions and vocabulary, watch this video: [Simply Explaining Financial Questions Everyone Has](https://www.youtube.com/watch?v=UWmwq9ojHJ8). 
+======================================================================
